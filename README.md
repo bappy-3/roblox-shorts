@@ -48,6 +48,10 @@ You get `video.mp4`, `cover.jpg` and a caption for your post.
 
 It needs Python 3.9+ and Chrome or Chromium. It has been tested on macOS. If something breaks on another system, please [open an issue](https://github.com/bappy-3/roblox-shorts/issues).
 
+## License
+
+[MIT](LICENSE). The third-party parts below keep their own licenses.
+
 ## Credits
 
 - [three.js](https://threejs.org) (MIT)

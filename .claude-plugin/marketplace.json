@@ -1,0 +1,18 @@
+{
+  "name": "bappy-3",
+  "description": "Roblox-style story video maker for Claude",
+  "owner": { "name": "bappy-3", "url": "https://github.com/bappy-3" },
+  "plugins": [
+    {
+      "name": "roblox-shorts",
+      "source": "./roblox-shorts",
+      "skills": ["./"],
+      "description": "Turns a one-line idea into a finished 3D Roblox-style story video with narration, captions, music and sound effects. Unofficial fan project.",
+      "author": { "name": "bappy-3", "url": "https://github.com/bappy-3" },
+      "homepage": "https://github.com/bappy-3/roblox-shorts",
+      "repository": "https://github.com/bappy-3/roblox-shorts",
+      "license": "MIT",
+      "keywords": ["video", "shorts", "animation", "3d", "storytelling"]
+    }
+  ]
+}

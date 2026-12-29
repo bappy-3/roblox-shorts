@@ -14,11 +14,13 @@ Type one idea. Get a finished 3D story video with characters, narration, caption
 3. Allow code execution and package installs (network access to package managers) in Claude's settings. The first run needs them to set up the narrator.
 
 **Claude Code**
-```bash
-git clone https://github.com/bappy-3/roblox-shorts.git
-mkdir -p ~/.claude/skills
-cp -r roblox-shorts/roblox-shorts ~/.claude/skills/
+
+Type these two commands inside Claude Code, one at a time:
 ```
+/plugin marketplace add bappy-3/roblox-shorts
+/plugin install roblox-shorts@bappy-3
+```
+If the skill doesn't show up, run `/reload-plugins` or restart Claude Code.
 
 ## Use
 

@@ -50,9 +50,17 @@ You get `video.mp4`, `cover.jpg` and a caption for your post.
 
 It needs Python 3.9+ and Chrome or Chromium. It has been tested on macOS. If something breaks on another system, please [open an issue](https://github.com/bappy-3/roblox-shorts/issues).
 
+## Silent edition
+
+[Blocky Shorts](blocky-shorts/) tells the story with captions only, with no AI voice and nothing to install.
+
+## Contributing
+
+Free and open source, and help is welcome. Read the [contributing guide](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md). Report security problems as described in [SECURITY.md](SECURITY.md).
+
 ## License
 
-[MIT](LICENSE). The third-party parts below keep their own licenses.
+Free to use, change and share, including in videos you earn money from: [MIT](LICENSE). The third-party parts below keep their own licenses.
 
 ## Credits
 

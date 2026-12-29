@@ -1,0 +1,19 @@
+{"title":"NEVER Wave Back 😱","format":"shorts","length":50,"music":"creepy","set":"street","mood":"night","cover":13,
+"cast":{"leo":"boy hair:spiky#d62828 shirt:hoodie#e63946 pants:#1d3557 skin:light","mia":"girl hair:pigtails#7a4a22 shirt:hoops#ffd166 pants:#7b2cbf skin:tan","him":"monster:grin","it":"monster:shadow"},
+"shots":[
+{"b":"hook","say":"If a giant waves at you, *never* wave back.","card":"NEVER/WAVE BACK","who":{"him":"0,-6 s1.5 grin wave","leo":"-.6,1.2 look:him"},"cam":"wide him low push | @never close him crash"},
+{"b":"hero","say":"This is Leo. He just moved into the *last* house on Maple Street.","set":"bedroom","mood":"warm","who":{"leo":"-.3,0 happy wave","box":"1.5,-.9 open","teddy":"-1.9,-.6"},"cam":"mid leo push | @just wide leo orbit"},
+{"b":"hero","say":"And every night, at *midnight*...","set":"street","mood":"night","who":{"clock":"0,0 s1.3"},"cam":"close clock crash","sfx":"tick"},
+{"b":"problem","say":"the same giant stood outside his window.","who":{"him":"0,-6.5 s1.3 grin idle","leo":".9,0 away worried"},"cam":"ots leo him push"},
+{"b":"problem","say":"It smiled. It *waved*. It never made a sound.","who":{"him":"0,-5 s1.4 grin wave"},"cam":"close him | @waved full him low | @never xclose him push","sfx":"creak"},
+{"b":"problem","say":["mia: Leo, don't! It wants you to *answer*!"],"set":"bedroom","who":{"mia":"-.8,0 scared look:leo point","leo":".9,0 worried look:mia"},"cam":"mia leo | @It close mia push"},
+{"b":"problem","say":"But on the *seventh* night, Leo waved back.","who":{"leo":"0,-1 worried | @Leo smug wave"},"cam":"mid leo low push | @waved close leo crash","fx":"slowmo@waved"},
+{"b":"suspense","say":"The giant stopped smiling.","set":"street","mood":"horror","who":{"him":"0,-5 s1.5 shock freeze"},"cam":"close him push","sfx":"heartbeat","fx":"smoke"},
+{"b":"suspense","say":"Then it started *running*. Straight at the house!","who":{"him":"0,-16>0,-3 s1.5 roar run"},"cam":"wide him low shake | @Straight close him crash shake","fx":"speed@Straight","sfx":"growl"},
+{"b":"suspense","say":"Leo locked the door. He held his breath. Then the *lights* went out.","set":"bedroom","who":{"leo":"0,0 scared scared","door":"-1.9,-1 rattle"},"cam":"leo door | @He close leo push | @lights xclose leo dutch","sfx":"knock click@lights"},
+{"b":"suspense","say":["The giant slammed on the glass, waving and *screaming*.","him: Leo! Look! Behind! You!"],"set":"street","who":{"him":"0,-3 s1.4 scared wave"},"cam":"mid him low shake | @waving close him | @Leo xclose him push | @Behind xclose him dutch","fx":"red"},
+{"b":"twist","say":"It was never waving *hello*.","set":"bedroom","mood":"dark","who":{"leo":"0,.6 shock freeze","it":"0,-1.6 evil loom"},"cam":"mid leo push | @waving leo it low"},
+{"b":"twist","say":"It was telling him... to *get out*.","mood":"blood","who":{"it":"0,-1.2 evil lunge","leo":"0,1 scared panic look:cam"},"cam":"close it low crash shake | @to leo it","fx":"glitch@get","sfx":"roar"},
+{"b":"twist","say":"Because the *real* monster was already inside.","who":{"it":"0,-1 evil reach","leo":"1.1,.8 scared tremble"},"cam":"xclose it push | @already it leo high","fx":"red","sfx":"laugh@inside"},
+{"b":"end","say":["So if something waves at you tonight...","it: Don't look at the *window*."],"mood":"dark","who":{"it":"0,-.5 evil peek"},"cam":"wide it push | @Don't xclose it push","fx":"black@window","sfx":"whisper"}
+],"post":"NEVER wave back 😱\n\nWould you have waved? 👋\n\n#shorts #story #scarystory #animation"}

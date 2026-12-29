@@ -1,0 +1,11 @@
+{
+  "name": "blocky-shorts",
+  "displayName": "Blocky Shorts",
+  "version": "1.0.0",
+  "description": "Turns a one-line idea into a finished 3D story video with blocky characters, big word-timed captions, music and sound effects. Vertical Shorts or normal 16:9.",
+  "author": { "name": "bappy-3", "url": "https://github.com/bappy-3" },
+  "homepage": "https://github.com/bappy-3/roblox-shorts/tree/main/blocky-shorts",
+  "repository": "https://github.com/bappy-3/roblox-shorts",
+  "license": "MIT",
+  "keywords": ["video", "shorts", "animation", "3d", "storytelling", "captions"]
+}

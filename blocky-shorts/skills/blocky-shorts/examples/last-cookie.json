@@ -1,0 +1,15 @@
+{"title":"Who ate the LAST cookie? 🍪","format":"shorts","length":30,"music":"funny","set":"kitchen","mood":"warm","cover":8,
+"make":{"cookie":"cyl 0,.45,0 .42,.14 #c98a4b r90,0,0; ball .15,.55,.08 .07 #3a2216; ball -.14,.4,.08 .07 #3a2216; ball .05,.27,.08 .06 #3a2216; ball -.1,.65,.08 .06 #3a2216"},
+"cast":{"max":"boy hair:messy#e8b84a shirt:hoodie#00a8e8 skin:pale","mom":"woman hair:bob#7a2f16 shirt:plain#ef476f","dog":"pet:dog skin:#c98a4b"},
+"shots":[
+{"b":"hook","say":"Whoever eats this cookie *disappears*.","card":"DON'T/EAT IT","who":{"cookie":"0,0,0 s1.6 hover","max":"0,-2.4 shock"},"cam":"close cookie crash | @disappears cookie max push"},
+{"b":"hero","say":"Max is nine. Max is *always* hungry.","who":{"max":"0,0 grin | @always laugh cheer"},"cam":"mid max low push | @always close max crash"},
+{"b":"problem","say":["Mom left one rule.","mom: Do *not* touch that cookie."],"who":{"mom":".9,.2 angry point look:max","max":"-.9,-.3 happy look:mom"},"cam":"mom max | @Do close mom low push"},
+{"b":"problem","say":"So Max took one *tiny* bite.","who":{"max":"0,0 smug hold +cookie"},"cam":"mid max push | @tiny xclose max","sfx":"crunch@bite"},
+{"b":"suspense","say":"First, his hands went *cold*.","mood":"horror","who":{"max":"0,0 worried down -"},"cam":"full max high push","sfx":"heartbeat"},
+{"b":"suspense","say":"Then the lights died. Something *licked* his ear.","mood":"dark","who":{"max":"0,0 scared freeze","eyes":"1.2,1,-2 | @Something 1,1.9,-.8"},"cam":"wide max | @Something close max push dutch","sfx":"click@lights"},
+{"b":"suspense","say":"Slowly... he turned around.","who":{"max":"0,0 worried look:dog","dog":"0,-2 blank"},"cam":"ots max dog push","fx":"slowmo"},
+{"b":"twist","say":"It was *Biscuit*. The dog.","mood":"warm","who":{"dog":"0,0 love","max":"-1.3,-1 shock"},"cam":"close dog crash | @The dog max low"},
+{"b":"twist","say":"The cookie never made you *vanish*. It was a dog treat.","who":{"max":"0,0 dizzy freeze","dog":"1,.4 laugh look:max"},"cam":"close max vertigo | @It max dog"},
+{"b":"end","say":["mom: Max? Where did the *second* one go?"],"who":{"mom":"0,-1.6 smug think","max":"-.8,.4 scared panic look:cam"},"cam":"mom max low push | @second close max crash","fx":"freeze@go","sfx":"fail@go"}
+],"post":"Never eat the last cookie 🍪😱\n\nWould you take a bite?\n\n#shorts #story #funny"}
